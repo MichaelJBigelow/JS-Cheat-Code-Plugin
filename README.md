@@ -3,7 +3,9 @@ The JS Cheat Code Plugin brings classic console cheat code functionality to mode
 
 ## Demo
 
-Open `debug.html` in a browser to try the plugin. You can open the file directly, or serve the folder locally (for example with `python3 -m http.server`) and visit `/debug.html`.
+**[Try the live demo](https://michaeljbigelow.github.io/JS-Cheat-Code-Plugin/)**
+
+Open `index.html` in a browser to try the plugin. You can open the file directly, or serve the folder locally (for example with `python3 -m http.server`) and visit `/index.html`.
 
 The demo page has an animated 8-bit background and shows the engine at work:
 
